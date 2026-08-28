@@ -1,0 +1,17 @@
+EOT20 ocean-tide constituent grids (redistributed, modified copy)
+=================================================================
+Hart-Davis Michael, Piccioni Gaia, Dettmering Denise, Schwatke Christian,
+Passaro Marcello, Seitz Florian (2021). EOT20 - A global Empirical Ocean Tide
+model from multi-mission satellite altimetry. SEANOE. https://doi.org/10.17882/79489
+Companion paper: Hart-Davis et al. (2021), Earth System Science Data,
+https://doi.org/10.5194/essd-13-3869-2021
+
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+         https://creativecommons.org/licenses/by/4.0/
+
+CHANGES MADE (2026-08-27): subset of the original SEANOE archive containing only
+the 17 ocean_tides constituents (load_tides omitted). Variables `real` and `imag`
+removed (redundant with amplitude/phase); `amplitude` and `phase` converted
+float64 -> float32 (max amplitude change 1.4e-4 cm); lat/lon unchanged; grid
+geometry, coverage and land mask unchanged. Used by the SurfGuide backend via
+pyTMD/eo-tides.
